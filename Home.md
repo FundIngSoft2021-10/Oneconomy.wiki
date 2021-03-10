@@ -25,8 +25,7 @@
 #### * Estudiante de ingeniería de sistemas
 #### * Séptimo semestre
 #### * Soy una persona flexible y estoy dispuesto a trabajar en lo que sea para llevar un equipo adelante en el desarrollo de un proyecto
-#### *
-#### *
+#### * 
 
 ***
 
