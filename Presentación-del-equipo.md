@@ -6,7 +6,7 @@
 
 #### * Ingeniero de sistemas
 #### * Noveno Semestre
-#### * Repitiendo calculo por 5 vez en mi carrera
+#### * Repitiendo cálculo por 5 vez en mi carrera
 #### * Actualmente soy un ingeniero de software junior en PayValida, me encanta montar bicicleta, jugar videojuegos y beber en mi tiempo libre, la vida sin viajar es muy aburrida por eso viajo siempre que puedo y trabajo/estudio desde el hotel. 
 
 ***
