@@ -1,8 +1,8 @@
-<img align="left" width="100%" height="300" src="https://user-images.githubusercontent.com/42181785/110684724-78bd6180-81ab-11eb-8b47-784ce73ce48c.png">
+<img align="left" width="100%" src="https://user-images.githubusercontent.com/42181785/110684724-78bd6180-81ab-11eb-8b47-784ce73ce48c.png">
 
 # Osman Beltran Murcia 
 
-<img align="left" height="175" src="https://user-images.githubusercontent.com/42181785/110684763-8246c980-81ab-11eb-99d9-5b0512b60afc.jpg">
+<img align="left" height="200" src="https://user-images.githubusercontent.com/42181785/110684763-8246c980-81ab-11eb-99d9-5b0512b60afc.jpg">
 
 #### * Ingeniero de sistemas
 #### * Noveno Semestre
