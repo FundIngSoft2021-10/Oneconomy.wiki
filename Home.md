@@ -1,7 +1,7 @@
 # Osman Beltran Murcia
-### * Ingeniero de sistemas
-### * Noveno Semestre
-### * Gusto de montar bicicleta y beber en mis días libres
+#### * Ingeniero de sistemas
+##### * Noveno Semestre
+##### * Gusto de montar bicicleta y beber en mis días libres
 
 # Santiago Fernández Becerra 
 ### * Ingeniería de Sistemas
