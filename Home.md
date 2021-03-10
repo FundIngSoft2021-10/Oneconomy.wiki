@@ -19,6 +19,9 @@
 ***
 
 # David Santiago Meneses Cifuentes
+
+<img align="left" height="200" src="https://user-images.githubusercontent.com/42181785/110688470-9b517980-81af-11eb-9ad1-986df742132f.png">
+
 #### * Estudiante de ingeniería de sistemas
 #### * Séptimo semestre
 #### * Soy una persona flexible y estoy dispuesto a trabajar en lo que sea para llevar un equipo adelante en el desarrollo de un proyecto
