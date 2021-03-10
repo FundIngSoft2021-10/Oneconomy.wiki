@@ -1,12 +1,12 @@
 # Osman Beltran Murcia
-## * Ingeniero de sistemas
-## * Noveno Semestre
-## * Gusto de montar bicicleta y beber en mis días libres
+### * Ingeniero de sistemas
+### * Noveno Semestre
+### * Gusto de montar bicicleta y beber en mis días libres
 
 # Santiago Fernández Becerra 
-## * Ingeniería de Sistemas
-## * Quinto semestre 
-## * Un tipo correcto, me gusta más documentar que programar a veces.  
+### * Ingeniería de Sistemas
+### * Quinto semestre 
+### * Un tipo correcto, me gusta más documentar que programar a veces.  
 
 # David Santiago Meneses Cifuentes
 ## * Estudiante de ingeniería de sistemas
