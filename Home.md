@@ -1,7 +1,9 @@
+![Oneconomy logo](https://ibb.co/BLy3Jxm)
 # Osman Beltran Murcia
 #### * Ingeniero de sistemas
 #### * Noveno Semestre
 #### * Gusto de montar bicicleta y beber en mis días libres
+![Osman Beltran Picture](https://ibb.co/WHyvVWy)
 
 # Santiago Fernández Becerra 
 #### * Ingeniería de Sistemas
