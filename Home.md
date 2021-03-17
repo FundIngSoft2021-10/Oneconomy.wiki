@@ -44,8 +44,9 @@
 ***
 
 #
-#*imaginen aqui hay una foto mia*
-#Miguel Angel Uribe Garcia 
+# *imaginen aqui hay una foto mia*
+
+#  Miguel Angel Uribe Garcia 
 #### * Estudiante de Ingeniería de Sistemas
 #### * Octavo Semestre
 #### * Diseño y Desarrollo aplicaciones independientes para facilitar acciones en mis rutinas, algun dia las publicare formalmente si me acuerdo.
