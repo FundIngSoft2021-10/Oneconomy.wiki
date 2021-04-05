@@ -1,4 +1,21 @@
+
 <img align="left" width="100%" src="https://user-images.githubusercontent.com/42181785/110684724-78bd6180-81ab-11eb-8b47-784ce73ce48c.png">
+
+#
+# Miguel Angel Uribe Garcia  *aqui deberia ir una foto* 
+
+#### * Estudiante de Ingeniería de Sistemas
+#### * Octavo Semestre
+#### * Diseño y Desarrollo aplicaciones independientes para facilitar acciones en mis rutinas, algun dia las publicare formalmente si me acuerdo.
+
+***
+
+# Santiago Fernández Becerra 
+#### * Ingeniería de Sistemas
+#### * Quinto semestre 
+#### * Un tipo correcto, me gusta más documentar que programar a veces.  
+
+***
 
 # Osman Beltran Murcia 
 
@@ -8,13 +25,6 @@
 #### * Noveno Semestre
 #### * Repitiendo cálculo por 5 vez en mi carrera
 #### * Actualmente soy un ingeniero de software junior en PayValida, me encanta montar bicicleta, jugar videojuegos y beber en mi tiempo libre, la vida sin viajar es muy aburrida por eso viajo siempre que puedo y trabajo/estudio desde el hotel. 
-
-***
-
-# Santiago Fernández Becerra 
-#### * Ingeniería de Sistemas
-#### * Quinto semestre 
-#### * Un tipo correcto, me gusta más documentar que programar a veces.  
 
 ***
 
@@ -43,10 +53,3 @@
 
 ***
 
-#
-# *imaginen aqui hay una foto mia*
-
-#  Miguel Angel Uribe Garcia 
-#### * Estudiante de Ingeniería de Sistemas
-#### * Octavo Semestre
-#### * Diseño y Desarrollo aplicaciones independientes para facilitar acciones en mis rutinas, algun dia las publicare formalmente si me acuerdo.
